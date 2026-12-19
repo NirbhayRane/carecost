@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+results/_unfitted.pkl
+eda.py
+eda_plots/
